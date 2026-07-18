@@ -1,4 +1,4 @@
-# Remote Lab
+## Contact
 
-Week 2 - GitHub Remotes Assignment
-Author: Om Desale
+Maintained by Om Desale
+GitHub: omdesale777
